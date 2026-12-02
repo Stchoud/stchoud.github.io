@@ -29,9 +29,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a mathematician with over five years of experience designing, developing, and optimizing robust ETL pipelines and data processing workflows using Python and R. I am currently pursuing a PhD in Bioinformatics at the Mathematics Research Center of the Academy of Athens and the National and Kapodistrian University of Athens. My research focuses on cancer informatics, aiming to uncover novel patterns in cancer initiation and progression. This work involves rigorous data curation over large datasets to exclude non-cancerous noise, as well as the development of machine learning algorithms and network graphs to extract statistically significant patterns. To this date, my research has identified 42 previously unreported mutational patterns using state-of-the-art algorithms.
+I am a Data Engineer and Bioinformatics PhD candidate with a background in mathematics and over five years of experience building data pipelines and analytical workflows. My work combines production data engineering in regulated environments with computational cancer research.
 
-This work has provided me with hands-on experience building automated data curation pipelines to handle complex, large-scale biological data. I'm skilled at identifying and resolving data flow bottlenecks and have a proven track record of creating clean, rigorously tested code for reproducible results. My recent completion of the IBM Data Engineering Professional Certificate has further strengthened my expertise in building scalable data infrastructure and applying industry best practices. I am eager to leverage my strong analytical background and new professional credential to contribute to efficient and scalable data infrastructure.
+In industry, I develop, maintain, and lead an enterprise data service built with SQL, Azure Data Factory (ADF), and SSIS. My focus is on enforcing complex business logic, maintaining core reporting tables, and building automated reconciliation pipelines across systemic, non-systemic, and migrated datasets for Bank of Greece regulatory reporting. I also design structured validation workflows to catch and resolve LLM-derived errors so downstream business insights remain reliable.
+
+In parallel, I am pursuing a PhD in Bioinformatics at the Mathematics Research Center of the Academy of Athens and the National and Kapodistrian University of Athens. My research focuses on cancer informatics—applying machine learning, clustering analysis, and network graph theory to multi-omics datasets (including TCGA and COSMIC) to uncover patterns in cancer initiation and progression. To date, this work has identified 42 previously unreported mutational patterns.
+
+Across both industry and research, I focus on writing clean, tested code and building reproducible, end-to-end pipelines in Python, R, SQL, and Bash—using Docker to containerize environments, pin dependencies, and ensure consistent execution across systems.
 
 
 <p align="center"> <img src="assets/myresearch/toolset.png" width=840> </p>
