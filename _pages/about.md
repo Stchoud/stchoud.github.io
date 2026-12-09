@@ -90,7 +90,7 @@ Across both industry and research, I focus on writing clean, tested code and bui
   <div class="stack-group">
     <span class="stack-label">Data Engineering & Cloud</span>
     <div class="stack-badges">
-      <span class="badge">SQL (T-SQL, PostgreSQL, MySQL)</span>
+      <span class="badge">SQL (T-SQL)</span>
       <span class="badge">Azure Data Factory</span>
       <span class="badge">SSIS</span>
       <span class="badge">Docker</span>
