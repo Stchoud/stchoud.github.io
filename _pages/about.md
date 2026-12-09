@@ -38,7 +38,88 @@ In parallel, I am pursuing a PhD in Bioinformatics at the Mathematics Research C
 Across both industry and research, I focus on writing clean, tested code and building reproducible, end-to-end pipelines in Python, R, SQL, and Bash—using Docker to containerize environments, pin dependencies, and ensure consistent execution across systems.
 
 
-<p align="center"> <img src="/assets/myresearch/toolset.png" width=840> </p>
+<style>
+  .tech-stack {
+    margin: 2.5rem 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid #2e2e2e;
+  }
+  .tech-stack h2 {
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: #f0f0f0;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+  .stack-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  .stack-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #9ca3af;
+  }
+  .stack-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .badge {
+    font-size: 0.85rem;
+    color: #e5e7eb;
+    background-color: #242424;
+    border: 1px solid #383838;
+    border-radius: 6px;
+    padding: 0.35rem 0.7rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+  }
+  .badge:hover {
+    border-color: #6b7280;
+    background-color: #2c2c2c;
+  }
+</style>
+
+<section class="tech-stack">
+  <h2>Technical Stack</h2>
+
+  <div class="stack-group">
+    <span class="stack-label">Data Engineering & Cloud</span>
+    <div class="stack-badges">
+      <span class="badge">SQL (T-SQL, PostgreSQL, MySQL)</span>
+      <span class="badge">Azure Data Factory</span>
+      <span class="badge">SSIS</span>
+      <span class="badge">Docker</span>
+      <span class="badge">Bash</span>
+    </div>
+  </div>
+
+  <div class="stack-group">
+    <span class="stack-label">Data Science & ML</span>
+    <div class="stack-badges">
+      <span class="badge">Python</span>
+      <span class="badge">pandas</span>
+      <span class="badge">NumPy</span>
+      <span class="badge">SciPy</span>
+      <span class="badge">scikit-learn</span>
+      <span class="badge">PyTorch</span>
+      <span class="badge">R</span>
+    </div>
+  </div>
+
+  <div class="stack-group">
+    <span class="stack-label">Bioinformatics</span>
+    <div class="stack-badges">
+      <span class="badge">Multi-Omics Integration</span>
+      <span class="badge">Clustering Analysis</span>
+      <span class="badge">Network Graph Theory</span>
+    </div>
+  </div>
+</section>
 
 ---
 
