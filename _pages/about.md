@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /
 subtitle:
-    <a href='https://academyofathens.dotsoft.gr/en/research/centers/mathematics'>Mathematics Research Center, Academy of Athens<br></a>
+    <a href='https://www.academyofathens.gr/en/ereyna/kentra/ereyna-mathimatikon/kentro-ereynon-theoritikon-kai-ephirmosmenon-mathimatikon'>Mathematics Research Center, Academy of Athens<br></a>
     <a href='https://school-en.med.uoa.gr/'>School of Medicine, National and Kapodistrian University of Athens</a>
 
 profile:
@@ -38,7 +38,7 @@ In parallel, I am pursuing a PhD in Bioinformatics at the Mathematics Research C
 Across both industry and research, I focus on writing clean, tested code and building reproducible, end-to-end pipelines in Python, R, SQL, and Bash—using Docker to containerize environments, pin dependencies, and ensure consistent execution across systems.
 
 
-<p align="center"> <img src="assets/myresearch/toolset.png" width=840> </p>
+<p align="center"> <img src="/assets/myresearch/toolset.png" width=840> </p>
 
 ---
 
