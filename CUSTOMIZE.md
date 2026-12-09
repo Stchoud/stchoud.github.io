@@ -67,7 +67,7 @@ Note that `posts` is also a collection, but it is a default collection created a
 
 ## Creating new projects
 
-You can create new projects by adding new Markdown files in the [\_projects](_projects/) directory. The easiest way to do this is to copy an existing project and modify it.
+You can create new projects by adding new Markdown files in the '\_projects' directory. The easiest way to do this is to copy an existing project and modify it.
 
 ## Adding some news
 
@@ -179,11 +179,11 @@ Here is a list of the main components that you may want to delete, and how to do
 
 To remove the blog, you have to:
 
-- delete [\_posts](_posts/) directory
-- delete blog page [\_pages/blog.md](_pages/blog.md)
-- remove reference to blog page in our [\_pages/dropdown.md](_pages/dropdown.md)
-- remove the `latest_posts` part in [\_pages/about.md](_pages/about.md)
-- remove the `Blog` section in the [\_config.yml](_config.yml) file and the related parts, like the `jekyll-archives`
+- delete '\_posts' directory
+- delete blog page '\_pages/blog.md'
+- remove reference to blog page in our '\_pages/dropdown.md'
+- remove the `latest_posts` part in '\_pages/about.md'
+- remove the `Blog` section in the '\_config.yml' file and the related parts, like the `jekyll-archives`
 
 You can also:
 
@@ -241,8 +241,8 @@ You can also:
 
 To remove the repositories, you can:
 
-- delete the repositories page [\_pages/repositories.md](_pages/repositories.md)
-- delete [\_includes/repository/](_includes/repository/) directory
+- delete the repositories page '\_pages/repositories.md'
+- delete '\_includes/repository/' directory
 
 ## Adding Token for Lighthouse Badger
 
